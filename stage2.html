@@ -1,0 +1,21 @@
+<h1>🔍 2단계: 숨겨진 메시지</h1>
+
+<p>
+이 종이는 요오드 용액으로 처리되어 있다.<br>
+비타민 C를 이용하면 무엇이 일어날까?
+</p>
+
+<input id="answer">
+<button onclick="checkAnswer()">제출</button>
+
+<script>
+function checkAnswer(){
+  const input = document.getElementById("answer").value;
+
+  if(input === "무색"){
+    alert("🎉 성공!");
+  } else {
+    alert("❌ 다시 시도!");
+  }
+}
+</script>

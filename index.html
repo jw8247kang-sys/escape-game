@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>과학 방탈출 - 1단계</title>
+</head>
+<body>
+
+<h1>🧪 1단계: 사라진 단서</h1>
+<p>
+이곳에는 단서가 숨겨져 있다.<br>
+현장에서 발견한 잎의 맥 모양은 무엇인가?
+</p>
+
+<input type="text" id="answer" placeholder="정답 입력">
+<button onclick="checkAnswer()">제출</button>
+
+<p id="result"></p>
+
+<script>
+function checkAnswer(){
+  const input = document.getElementById("answer").value.trim();
+
+  if(input === "그물맥"){
+    window.location.href = "stage2.html";
+  } else {
+    document.getElementById("result").innerText = "❌ 틀렸습니다!";
+  }
+}
+</script>
+
+</body>
+</html>
